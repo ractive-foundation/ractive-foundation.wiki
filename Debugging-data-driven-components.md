@@ -1,8 +1,9 @@
+## Passing/reformatting data from parent to child
+
 For an example of reformatting data from parent -> child components:
 
-https://github.com/themacclesoft/ractive-foundation/blob/master/src/components/ux-tabarea/ux-tabarea.hbs#L13
-
-https://github.com/themacclesoft/ractive-foundation/blob/master/src/components/ux-tabarea/ux-tabarea.js#L5
+* [ux-tabarea.hbs](https://github.com/themacclesoft/ractive-foundation/blob/master/src/components/ux-tabarea/ux-tabarea.hbs#L13)
+* [ux-tabarea.js](https://github.com/themacclesoft/ractive-foundation/blob/master/src/components/ux-tabarea/ux-tabarea.js#L5)
 
 ## Debugging Example
 
