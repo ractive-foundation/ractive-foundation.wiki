@@ -8,8 +8,8 @@ For an example of reformatting data from parent -> child components:
 ## Debugging Example
 
 ```javascript
-// Load "data" demo page, open up your browser console.
-http://localhost:9080/data.html
+// Load "data" demo page, open up your browser console (or whatever your port is):
+// http://localhost:9080/data.html
 
 // This is our global object which contains all objects, instances, etc.
 window.RactiveF;
