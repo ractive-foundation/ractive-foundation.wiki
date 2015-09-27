@@ -1,4 +1,4 @@
-The ractive-foundation documentation can be found at [http://ractive-foundation.github.io/ractive-foundation/](http://ractive-foundation.github.io/ractive-foundation/)
+The ractive-foundation documentation can be found at [http://ractive-foundation.github.io/ractive-foundation/](http://ractive-foundation.github.io/ractive-foundation/) you can find documentation about [Ractive.js](http://www.ractivejs.org/) and [Foundation](http://foundation.zurb.com/docs/) at their respective websites.
 
 # Tools
 Ractive-foundation uses the following tools for development:
