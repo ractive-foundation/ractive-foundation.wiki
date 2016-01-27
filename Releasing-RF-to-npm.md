@@ -1,5 +1,6 @@
 Requirements
 * Node v0.12.8 (npm 2.14.x)
+* `npm prune && npm install`
 
 Steps
 * `npm version minor`
