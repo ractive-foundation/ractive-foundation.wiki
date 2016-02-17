@@ -32,7 +32,7 @@ Here's a case study between two methods.
 ***
 
 
-####Component JS
+####Component JS (ux-anchor.js)
 **Scenario A**
 ```javascript
 Ractive.extend({
