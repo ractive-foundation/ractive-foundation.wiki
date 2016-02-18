@@ -58,7 +58,7 @@ Ractive.extend({
 ####Listeners (from parent or other)
 **Scenario A**
 ```javascript
-ractive.on('ux-anchor.semanticEvent', function (event) {
+ractive.on('semanticEvent', function (event) {
   // event: {
   //   context: { ... }, // { foo: 'bar' }
   //   original: { ... } // Original event
