@@ -38,13 +38,13 @@ Here's a case study between two approaches to handling events.
 Ractive.extend({
 	template: Ractive.defaults.templates['ux-anchor'],
 	isolated: true,
-        oninit: function () {
-            this.on('anchorClicked', function () {
-                var args = [this.get('onclick')].concat(Array.prototype.slice.call(arguments));
-                this.fire.apply(this, args);
-                return false;
-            });
-        }
+	oninit: function () {
+		this.on('anchorClicked', function () {
+			var args = [this.get('onclick')].concat(Array.prototype.slice.call(arguments));
+			this.fire.apply(this, args);
+			return false;
+		});
+	}
 });
 ```
 **Scenario B**
