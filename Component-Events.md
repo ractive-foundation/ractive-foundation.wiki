@@ -41,7 +41,7 @@ Ractive.extend({
         oninit: function () {
             this.on('anchorClicked', function () {
                 var args = [this.get('onclick')].concat(Array.prototype.slice.call(arguments));
-		this.fire.apply(this, args);
+                this.fire.apply(this, args);
                 return false;
             });
         }
